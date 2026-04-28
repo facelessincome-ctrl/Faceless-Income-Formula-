@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Faceless Income Formula — Make Money Online Without Showing Your Face</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --white: #FDFCFB;
+      --cream: #F5F0E8;
+      --beige: #EDE5D4;
+      --warm-tan: #D9CEBC;
+      --stone: #9E9489;
+      --charcoal: #2A2622;
+      --soft-black: #1C1A18;
+      --muted: #6B625A;
+      --green: #7A9E7E;
+      --green-dark: #5C7A60;
+      --green-light: #EAF2EB;
+      --red: #C0392B;
+      --accent: #C9A97A;
+      --accent-light: #F0E6D3;
+      --serif: 'Cormorant Garamond', Georgia, serif;
+      --sans: 'DM Sans', system-ui, sans-serif;
+    }
+
+    html { scroll-behavior: smooth; }
+    body { background: var(--white); color: var(--soft-black); font-family: var(--sans); font-weight: 300; line-height: 1.7; overflow-x: hidden; }
+
+    /* ── NAV ── */
+    nav { display: flex; justify-content: center; align-items: center; padding: 1.2rem 2rem; border-bottom: 1px solid var(--beige); background: var(--white); position: sticky; top: 0; z-index: 100; }
+    .logo { font-family: var(--serif); font-size: 1.1rem; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--charcoal); }
+
+    /* ── HERO ── */
+    .hero { min-height: 94vh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 5rem 1.5rem 4rem; background: var(--white); position: relative; overflow: hidden; }
+    .hero::before { content: ''; position: absolute; top: -100px; left: 50%; transform: translateX(-50%); width: 700px; height: 700px; background: radial-gradient(ellipse at center, #EAF2EB 0%, transparent 65%); pointer-events: none; }
+    .hero-tag { display: inline-block; font-size: 0.68rem; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: var(--green-dark); border: 1px solid var(--green); padding: 0.35rem 1rem; border-radius: 100px; margin-bottom: 2rem; animation: fadeUp 0.8s ease both; background: var(--green-light); }
+    h1 { font-family: var(--serif); font-size: clamp(2.8rem, 8vw, 5.6rem); font-weight: 300; line-height: 1.1; color: var(--soft-black); max-width: 800px; margin-bottom: 1.6rem; animation: fadeUp 0.9s 0.1s ease both; }
+    h1 em { font-style: italic; color: var(--green-dark); }
+    .hero-sub { font-size: 1rem; color: var(--muted); max-width: 500px; margin-bottom: 2.6rem; line-height: 1.9; animation: fadeUp 0.9s 0.2s ease both; }
+    .btn-green { display: inline-block; background: var(--green); color: #fff; font-family: var(--sans); font-size: 0.85rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; text-decoration: none; padding: 1.1rem 2.8rem; border-radius: 8px; border: none; cursor: pointer; transition: background 0.25s, transform 0.2s, box-shadow 0.25s; animation: fadeUp 0.9s 0.3s ease both; }
+    .btn-green:hover { background: var(--green-dark); transform: translateY(-2px); box-shadow: 0 12px 30px rgba(122,158,126,0.35); }
+    .btn-sub { display: block; font-size: 0.72rem; font-weight: 400; letter-spacing: 0.06em; opacity: 0.85; margin-top: 0.25rem; text-transform: none; }
+    .hero-note { margin-top: 1.1rem; font-size: 0.76rem; color: var(--stone); animation: fadeUp 0.9s 0.4s ease both; }
+    .deco-line { width: 1px; height: 55px; background: linear-gradient(to bottom, transparent, var(--beige)); margin: 3rem auto 0; animation: fadeUp 1s 0.5s ease both; }
+
+    /* ── SHARED ── */
+    section { padding: 5rem 1.5rem; }
+    .container { max-width: 700px; margin: 0 auto; }
+    .container-wide { max-width: 960px; margin: 0 auto; }
+    .section-label { font-size: 0.64rem; font-weight: 500; letter-spacing: 0.24em; text-transform: uppercase; color: var(--stone); margin-bottom: 1.2rem; display: flex; align-items: center; gap: 0.7rem; }
+    .section-label::before { content: ''; display: inline-block; width: 20px; height: 1px; background: var(--stone); }
+    h2 { font-family: var(--serif); font-size: clamp(2rem, 5vw, 3.4rem); font-weight: 300; line-height: 1.2; color: var(--soft-black); margin-bottom: 1.2rem; }
+    h2 em { font-style: italic; color: var(--green-dark); }
+    p { color: var(--muted); font-size: 0.95rem; line-height: 1.9; }
+
+    /* ── PAIN ── */
+    .pain { background: var(--cream); }
+    .pain-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1.3rem; margin-top: 2.8rem; }
+    .pain-card { background: var(--white); border: 1px solid var(--beige); border-radius: 14px; padding: 1.8rem 1.5rem; text-align: center; transition: transform 0.2s, box-shadow 0.2s; }
+    .pain-card:hover { transform: translateY(-4px); box-shadow: 0 14px 36px rgba(0,0,0,0.07); }
+    .pain-icon { font-size: 1.7rem; margin-bottom: 0.8rem; display: block; }
+    .pain-card h3 { font-family: var(--serif); font-size: 1.1rem; font-weight: 500; color: var(--charcoal); margin-bottom: 0.4rem; }
+    .pain-card p { font-size: 0.86rem; }
+
+    /* ── SOLUTION ── */
+    .solution { background: var(--soft-black); }
+    .solution .section-label { color: var(--stone); }
+    .solution .section-label::before { background: var(--stone); }
+    .solution h2 { color: var(--white); }
+    .solution h2 em { color: var(--green); }
+    .solution p { color: rgba(255,255,255,0.55); }
+    .solution-body { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; margin-top: 3rem; }
+    .solution-text p { margin-bottom: 1.1rem; }
+    .solution-visual { background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.1); border-radius: 18px; padding: 2.2rem; display: flex; flex-direction: column; gap: 1.2rem; }
+    .sol-stat { display: flex; align-items: center; gap: 1rem; }
+    .sol-stat-icon { width: 38px; height: 38px; border-radius: 9px; background: rgba(122,158,126,0.18); display: flex; align-items: center; justify-content: center; font-size: 1rem; flex-shrink: 0; }
+    .sol-stat-text .label { font-size: 0.7rem; color: var(--stone); letter-spacing: 0.1em; text-transform: uppercase; display: block; }
+    .sol-stat-text .value { font-family: var(--serif); font-size: 1.2rem; color: var(--white); font-weight: 400; }
+
+    /* ── WHAT YOU GET ── */
+    .gets { background: var(--white); }
+    .gets-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1.1rem; margin-top: 2.8rem; }
+    .get-item { display: flex; align-items: flex-start; gap: 1rem; padding: 1.5rem; background: var(--cream); border-radius: 12px; border: 1px solid var(--beige); transition: border-color 0.2s, transform 0.2s; }
+    .get-item:hover { border-color: var(--green); transform: translateY(-2px); }
+    .check { width: 24px; height: 24px; background: var(--green); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 0.1rem; }
+    .check svg { width: 11px; height: 11px; stroke: #fff; fill: none; stroke-width: 2.5; }
+    .get-text h4 { font-family: var(--serif); font-size: 1.05rem; font-weight: 500; color: var(--charcoal); margin-bottom: 0.25rem; }
+    .get-text p { font-size: 0.85rem; }
+
+    /* ── BONUSES ── */
+    .bonuses { background: var(--cream); }
+    .bonus-header { background: var(--green); color: #fff; text-align: center; padding: 0.9rem 1.5rem; border-radius: 10px; font-size: 0.82rem; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; margin-bottom: 1.5rem; }
+    .bonus-item { background: var(--white); border: 1px solid var(--beige); border-radius: 16px; padding: 2rem 1.8rem; margin-bottom: 2.5rem; display: grid; grid-template-columns: auto 1fr; gap: 1.5rem; align-items: start; transition: box-shadow 0.2s; }
+    .bonus-item:hover { box-shadow: 0 8px 28px rgba(0,0,0,0.07); }
+    .bonus-num { width: 52px; height: 52px; background: var(--green); border-radius: 12px; display: flex; align-items: center; justify-content: center; font-family: var(--serif); font-size: 1.5rem; color: #fff; font-weight: 400; flex-shrink: 0; }
+    .bonus-content h3 { font-family: var(--serif); font-size: 1.2rem; font-weight: 500; color: var(--charcoal); margin-bottom: 0.4rem; line-height: 1.3; }
+    .bonus-content p { font-size: 0.87rem; margin-bottom: 0.6rem; }
+    .bonus-value { display: inline-flex; align-items: center; gap: 0.5rem; font-size: 0.82rem; font-weight: 700; margin-top: 0.4rem; }
+    .bonus-value .was { color: var(--red); text-decoration: line-through; }
+    .bonus-value .free { color: var(--green-dark); letter-spacing: 0.08em; }
+    .bonus-badge { display: inline-block; background: var(--accent-light); border: 1px solid var(--accent); color: var(--accent); font-size: 0.6rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.18rem 0.55rem; border-radius: 100px; margin-left: 0.4rem; vertical-align: middle; }
+    .earnings-box { background: var(--green-light); border: 1px solid var(--green); border-radius: 10px; padding: 0.9rem 1.1rem; margin: 0.7rem 0; font-size: 0.85rem; color: var(--charcoal); line-height: 1.8; }
+    .earnings-box strong { display: block; color: var(--green-dark); font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 0.3rem; }
+
+    /* ── TRANSFORMATION ── */
+    .transform { background: var(--beige); }
+    .transform-split { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 2.8rem; }
+    .transform-col { background: var(--white); border-radius: 16px; padding: 2rem; }
+    .transform-col.after { background: var(--soft-black); }
+    .t-label { font-size: 0.64rem; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 500; color: var(--stone); margin-bottom: 1.3rem; display: block; }
+    .after .t-label { color: var(--green); }
+    .t-item { display: flex; align-items: flex-start; gap: 0.75rem; margin-bottom: 0.9rem; }
+    .t-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--warm-tan); margin-top: 0.5rem; flex-shrink: 0; }
+    .after .t-dot { background: var(--green); }
+    .t-item span { font-size: 0.88rem; color: var(--muted); line-height: 1.6; }
+    .after .t-item span { color: rgba(255,255,255,0.7); }
+
+    /* ── TESTIMONIALS ── */
+    .testimonials { background: var(--white); }
+    .testi-intro { font-family: var(--serif); font-size: clamp(1.8rem, 4vw, 2.8rem); font-weight: 300; text-align: center; margin-bottom: 0.5rem; color: var(--soft-black); }
+    .testi-intro em { font-style: italic; color: var(--green-dark); }
+    .testi-sub { text-align: center; margin-bottom: 3rem; }
+    .testi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.2rem; }
+    .testi-card { background: var(--cream); border: 2px solid var(--green); border-radius: 16px; padding: 1.6rem; }
+    .testi-msg-bubble { background: #E9E9EB; border-radius: 18px 18px 18px 4px; padding: 1rem 1.2rem; font-size: 0.9rem; color: var(--charcoal); line-height: 1.65; margin-bottom: 1rem; }
+    .testi-footer { display: flex; align-items: center; gap: 0.7rem; }
+    .testi-avatar { width: 34px; height: 34px; border-radius: 50%; background: var(--green); display: flex; align-items: center; justify-content: center; font-size: 0.9rem; color: #fff; font-weight: 600; flex-shrink: 0; }
+    .testi-name { font-size: 0.78rem; font-weight: 500; color: var(--charcoal); display: block; }
+    .testi-handle { font-size: 0.72rem; color: var(--stone); }
+    .testi-heart { color: #e74c3c; font-size: 1rem; margin-left: auto; }
+
+    /* ── PRICING ── */
+    .pricing { background: var(--cream); text-align: center; }
+    .price-card { max-width: 480px; margin: 3rem auto 0; background: var(--white); border: 2px solid var(--green); border-radius: 20px; padding: 2.8rem 2.2rem; position: relative; overflow: hidden; }
+    .price-card::before { content: ''; position: absolute; top: -50px; right: -50px; width: 160px; height: 160px; background: radial-gradient(circle, rgba(122,158,126,0.12) 0%, transparent 70%); pointer-events: none; }
+    .badge-green { display: inline-block; background: var(--green); color: #fff; font-size: 0.65rem; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; padding: 0.3rem 0.9rem; border-radius: 100px; margin-bottom: 1.2rem; }
+    .price-title { font-family: var(--serif); font-size: 1.5rem; font-weight: 500; color: var(--charcoal); margin-bottom: 0.4rem; }
+    .price-desc { font-size: 0.84rem; color: var(--stone); margin-bottom: 1.8rem; }
+    .total-value { font-family: var(--serif); font-size: 1rem; color: var(--red); text-decoration: line-through; margin-bottom: 0.3rem; }
+    .price-main-line { font-size: 0.95rem; color: var(--muted); margin-bottom: 0.8rem; }
+    .price-main-line strong { font-family: var(--serif); font-size: 1.05rem; text-decoration: line-through; color: var(--charcoal); }
+    .price-amount { display: flex; align-items: flex-start; justify-content: center; gap: 0.3rem; margin-bottom: 0.3rem; }
+    .currency { font-size: 1.5rem; font-weight: 400; color: var(--green-dark); margin-top: 0.5rem; }
+    .amount { font-family: var(--serif); font-size: 5rem; font-weight: 300; line-height: 1; color: var(--soft-black); }
+    .price-hype { font-size: 1rem; color: var(--green-dark); font-weight: 500; margin-bottom: 0.3rem; }
+    .price-note { font-size: 0.77rem; color: var(--stone); margin-bottom: 2rem; }
+    .price-includes { border-top: 1px solid var(--beige); padding-top: 1.6rem; margin-bottom: 1.8rem; display: flex; flex-direction: column; gap: 0.75rem; }
+    .pi-row { display: flex; align-items: flex-start; gap: 0.75rem; text-align: left; }
+    .pi-check { width: 20px; height: 20px; border-radius: 50%; background: var(--green-light); border: 1px solid var(--green); display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 0.15rem; }
+    .pi-check svg { width: 10px; height: 10px; stroke: var(--green-dark); fill: none; stroke-width: 2.5; }
+    .pi-row span { font-size: 0.85rem; color: var(--charcoal); line-height: 1.5; }
+    .guarantee { display: flex; align-items: center; justify-content: center; gap: 0.5rem; margin-top: 1.3rem; font-size: 0.77rem; color: var(--stone); }
+
+    /* ── FAQ ── */
+    .faq { background: var(--white); }
+    .faq-list { margin-top: 2.8rem; display: flex; flex-direction: column; gap: 0.75rem; }
+    .faq-item { background: var(--cream); border: 1px solid var(--beige); border-radius: 12px; overflow: hidden; }
+    .faq-q { width: 100%; background: none; border: none; padding: 1.2rem 1.5rem; display: flex; justify-content: space-between; align-items: center; cursor: pointer; font-family: var(--sans); font-size: 0.9rem; font-weight: 400; color: var(--charcoal); text-align: left; gap: 1rem; }
+    .faq-q .arrow { width: 22px; height: 22px; border: 1px solid var(--warm-tan); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; transition: transform 0.3s; font-size: 0.7rem; color: var(--stone); }
+    .faq-item.open .arrow { transform: rotate(180deg); }
+    .faq-a { padding: 0 1.5rem; max-height: 0; overflow: hidden; transition: max-height 0.4s ease, padding 0.3s; }
+    .faq-item.open .faq-a { max-height: 400px; padding: 0 1.5rem 1.2rem; }
+    .faq-a p { font-size: 0.86rem; }
+
+    /* ── FOOTER ── */
+    footer { background: var(--soft-black); text-align: center; padding: 3rem 1.5rem; }
+    .footer-logo { font-family: var(--serif); font-size: 1.1rem; color: var(--white); letter-spacing: 0.16em; text-transform: uppercase; margin-bottom: 0.9rem; }
+    footer p { font-size: 0.76rem; color: var(--stone); }
+    footer a { color: var(--stone); text-decoration: none; }
+    footer a:hover { color: var(--green); }
+
+    /* ── ANIMATIONS ── */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    .reveal { opacity: 0; transform: translateY(26px); transition: opacity 0.7s ease, transform 0.7s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    /* ── MOBILE ── */
+    @media (max-width: 680px) {
+      .solution-body { grid-template-columns: 1fr; gap: 2.5rem; }
+      .transform-split { grid-template-columns: 1fr; }
+      .bonus-item { grid-template-columns: 1fr; }
+      .bonus-num { margin: 0 auto 0.5rem; }
+      section { padding: 3.5rem 1.2rem; }
+      .price-card { padding: 2rem 1.4rem; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <span class="logo">Faceless Income Formula</span>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <span class="hero-tag">✦ Your digital income era starts now</span>
+  <h1>Make Real Money Online<br><em>Without Showing</em><br>Your Face.</h1>
+  <p class="hero-sub">The complete step-by-step formula for building a profitable faceless digital marketing business — anonymously, sustainably, and starting from zero.</p>
+  <a href="https://selar.com/114f874u71" target="_blank" rel="noopener" class="btn-green">
+    Yes, I Want Instant Access →
+    <span class="btn-sub">Get everything for just $27 today</span>
+  </a>
+  <p class="hero-note">🔒 Secure checkout &nbsp;·&nbsp; Instant digital download &nbsp;·&nbsp; 30-day money-back guarantee</p>
+  <div class="deco-line"></div>
+</section>
+
+<!-- PAIN -->
+<section class="pain">
+  <div class="container">
+    <p class="section-label">Does this sound like you?</p>
+    <h2>You want freedom, but this keeps <em>stopping you</em></h2>
+  </div>
+  <div class="container-wide">
+    <div class="pain-grid">
+      <div class="pain-card reveal">
+        <span class="pain-icon">🎭</span>
+        <h3>"I hate being on camera"</h3>
+        <p>You want the income but dread putting your face and life on display for the entire internet to judge.</p>
+      </div>
+      <div class="pain-card reveal">
+        <span class="pain-icon">🌀</span>
+        <h3>"I don't know where to start"</h3>
+        <p>Endless tabs, contradicting advice, and nothing to show for hours of research. The overwhelm is real.</p>
+      </div>
+      <div class="pain-card reveal">
+        <span class="pain-icon">⏳</span>
+        <h3>"I don't have enough time"</h3>
+        <p>You're juggling life, work, and ambition. You need a system that works even when you're not online.</p>
+      </div>
+      <div class="pain-card reveal">
+        <span class="pain-icon">💸</span>
+        <h3>"I've tried before and failed"</h3>
+        <p>Bought courses that led nowhere. This time, you need something that actually delivers results.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOLUTION -->
+<section class="solution">
+  <div class="container-wide">
+    <p class="section-label">The solution</p>
+    <div class="solution-body">
+      <div class="solution-text">
+        <h2>Your new<br><em>quiet empire</em></h2>
+        <p>Faceless digital marketing is the art of building an online brand that sells — without you ever stepping on camera, revealing your identity, or being glued to your phone.</p>
+        <p>The Faceless Income Formula gives you the exact roadmap: the platforms, the content systems, the monetization strategies — proven, actionable, and doable from zero.</p>
+        <p>No followers required. No viral moments needed. Just a compounding system that earns while you live your life.</p>
+      </div>
+      <div class="solution-visual">
+        <div class="sol-stat">
+          <div class="sol-stat-icon">📱</div>
+          <div class="sol-stat-text">
+            <span class="label">Platforms covered</span>
+            <span class="value">TikTok, Instagram, YouTube & more</span>
+          </div>
+        </div>
+        <div class="sol-stat">
+          <div class="sol-stat-icon">🤖</div>
+          <div class="sol-stat-text">
+            <span class="label">AI-powered tools</span>
+            <span class="value">Full toolkit included</span>
+          </div>
+        </div>
+        <div class="sol-stat">
+          <div class="sol-stat-icon">💰</div>
+          <div class="sol-stat-text">
+            <span class="label">Income streams</span>
+            <span class="value">7+ monetization paths</span>
+          </div>
+        </div>
+        <div class="sol-stat">
+          <div class="sol-stat-icon">⏱️</div>
+          <div class="sol-stat-text">
+            <span class="label">Time to start</span>
+            <span class="value">As little as 1–2 hrs/day</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT YOU GET -->
+<section class="gets">
+  <div class="container">
+    <p class="section-label reveal">Everything inside</p>
+    <h2 class="reveal">What you'll <em>get</em></h2>
+    <p class="reveal">Every strategy, template, and tool laid out clearly. No fluff, no gatekeeping.</p>
+  </div>
+  <div class="container-wide">
+    <div class="gets-grid">
+      <div class="get-item reveal">
+        <div class="check"><svg viewBox="0 0 12 10"><polyline points="1,5 4,8 11,1"/></svg></div>
+        <div class="get-text"><h4>The Faceless Brand Blueprint</h4><p>Build a brand that attracts buyers — without a personal identity attached to it.</p></div>
+      </div>
+      <div class="get-item reveal">
+        <div class="check"><svg viewBox="0 0 12 10"><polyline points="1,5 4,8 11,1"/></svg></div>
+        <div class="get-text"><h4>Platform Mastery Guides</h4><p>Instagram Reels, TikTok, YouTube & Facebook — faceless-first strategies for each.</p></div>
+      </div>
+      <div class="get-item reveal">
+        <div class="check"><svg viewBox="0 0 12 10"><polyline points="1,5 4,8 11,1"/></svg></div>
+        <div class="get-text"><h4>AI Content Creation System</h4><p>Use ChatGPT, Canva & automation to batch a month of content in one afternoon.</p></div>
+      </div>
+      <div class="get-item reveal">
+        <div class="check"><svg viewBox="0 0 12 10"><polyline points="1,5 4,8 11,1"/></svg></div>
+        <div class="get-text"><h4>Digital Product Creation Kit</h4><p>Create and sell your own eBooks, templates, and guides — from complete scratch.</p></div>
+      </div>
+      <div class="get-item reveal">
+        <div class="check"><svg viewBox="0 0 12 10"><polyline points="1,5 4,8 11,1"/></svg></div>
+        <div class="get-text">
+          <h4>Master Resale Rights – Keep 100% Profit</h4>
+          <p>Buy this course once and you get full Master Resale Rights. Sell the exact same course (including all bonuses) and keep 100% of the profit for yourself.</p>
+        </div>
+      </div>
+      <div class="get-item reveal">
+        <div class="check"><svg viewBox="0 0 12 10"><polyline points="1,5 4,8 11,1"/></svg></div>
+        <div class="get-text">
+          <h4>5,000+ Done-For-You Faceless Videos & Reels</h4>
+          <p>Never run out of content again. Get 5,000+ ready-to-post faceless reels & short videos + 30+ carousels for Instagram, TikTok, YouTube, and more.</p>
+        </div>
+      </div>
+      <div class="get-item reveal">
+        <div class="check"><svg viewBox="0 0 12 10"><polyline points="1,5 4,8 11,1"/></svg></div>
+        <div class="get-text"><h4>Passive Income Stacking Guide</h4><p>Layer multiple income streams so money keeps coming — with or without your attention.</p></div>
+      </div>
+      <div class="get-item reveal">
+        <div class="check"><svg viewBox="0 0 12 10"><polyline points="1,5 4,8 11,1"/></svg></div>
+        <div class="get-text"><h4>30-Day Action Plan</h4><p>Day-by-day roadmap from zero to your first digital sale in 30 days or less.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BONUSES -->
+<section class="bonuses">
+  <div class="container-wide">
+    <div class="container">
+      <p class="section-label reveal">Wait, there's more</p>
+      <h2 class="reveal">Free <em>Bonuses</em> Included</h2>
+      <p class="reveal">Order today and get these exclusive bonuses — absolutely free.</p>
+    </div>
+
+    <div style="margin-top:2.5rem;">
+
+      <div class="bonus-header reveal">🎁 FREE BONUS #1</div>
+      <div class="bonus-item reveal">
+        <div class="bonus-num">1</div>
+        <div class="bonus-content">
+          <h3>625 Ready-To-Post Quotes <span class="bonus-badge">Resell Rights</span></h3>
+          <p>Plug, post, and go. Turn these into reels, carousels, or story content in minutes. Never run out of content ideas again.</p>
+          <div class="bonus-value">INCLUDED:&nbsp;<span class="was">$67</span>&nbsp;<span class="free">FREE</span></div>
+        </div>
+      </div>
+
+      <div class="bonus-header reveal">🎁 FREE BONUS #2</div>
+      <div class="bonus-item reveal">
+        <div class="bonus-num">2</div>
+        <div class="bonus-content">
+          <h3>Build & Launch Your Own Faceless Store <span class="bonus-badge">Beacons & Stan Store</span></h3>
+          <p>A complete step-by-step guide showing you exactly how to set up and launch your own profitable faceless digital store using Beacons or Stan Store — no coding needed, with screenshots, templates, and monetization strategies included.</p>
+          <div class="bonus-value">INCLUDED:&nbsp;<span class="was">$47</span>&nbsp;<span class="free">FREE</span></div>
+        </div>
+      </div>
+
+      <div class="bonus-header reveal">🎁 FREE BONUS #3</div>
+      <div class="bonus-item reveal">
+        <div class="bonus-num">3</div>
+        <div class="bonus-content">
+          <h3>Done-For-You Ebook Cover Templates <span class="bonus-badge">Resell Rights</span></h3>
+          <p>Simple, beautiful Canva templates for your digital products. No design skills needed — just edit and publish.</p>
+          <div class="bonus-value">INCLUDED:&nbsp;<span class="was">$27</span>&nbsp;<span class="free">FREE</span></div>
+        </div>
+      </div>
+
+      <div class="bonus-header reveal">🎁 FREE BONUS #4</div>
+      <div class="bonus-item reveal">
+        <div class="bonus-num">4</div>
+        <div class="bonus-content">
+          <h3>Master Resale Rights – Keep 100% Profit <span class="bonus-badge">MRR</span></h3>
+          <p>Buy this course once and you get full Master Resale Rights. That means you can sell the exact same course (with all bonuses) and keep 100% of the profit for yourself.</p>
+          <div class="earnings-box">
+            <strong>💰 Realistic Earnings Examples</strong>
+            • Sell 5 copies in a week = <b>$135</b><br>
+            • Sell 1 copy per day for 30 days = <b>$810/month</b>
+          </div>
+          <p>You have full control — keep the bonuses, remove them, or add your own. The choice is yours.</p>
+          <div class="bonus-value" style="margin-top:0.6rem;">INCLUDED:&nbsp;<span class="was">$97</span>&nbsp;<span class="free">FREE</span></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- TRANSFORMATION -->
+<section class="transform">
+  <div class="container">
+    <p class="section-label reveal">Your future self</p>
+    <h2 class="reveal">Imagine waking up to <em>sale notifications</em></h2>
+    <p class="reveal">Here's what changes when you follow the formula.</p>
+  </div>
+  <div class="container-wide">
+    <div class="transform-split">
+      <div class="transform-col reveal">
+        <span class="t-label">Before</span>
+        <div class="t-item"><div class="t-dot"></div><span>Trading hours for dollars with no end in sight</span></div>
+        <div class="t-item"><div class="t-dot"></div><span>Scrolling past success stories wondering "why not me?"</span></div>
+        <div class="t-item"><div class="t-dot"></div><span>Scared to start because of cameras and judgment</span></div>
+        <div class="t-item"><div class="t-dot"></div><span>Overwhelmed by options and zero digital income</span></div>
+        <div class="t-item"><div class="t-dot"></div><span>Trying things with no real system or direction</span></div>
+      </div>
+      <div class="transform-col after reveal">
+        <span class="t-label">After</span>
+        <div class="t-item"><div class="t-dot"></div><span>Waking up to passive income earned while you slept</span></div>
+        <div class="t-item"><div class="t-dot"></div><span>A faceless brand that grows quietly and consistently</span></div>
+        <div class="t-item"><div class="t-dot"></div><span>Total privacy — no face, no drama, no burnout</span></div>
+        <div class="t-item"><div class="t-dot"></div><span>A clear system you own and understand completely</span></div>
+        <div class="t-item"><div class="t-dot"></div><span>Multiple income streams finally stacking up</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <div class="container">
+    <p class="testi-intro reveal">Don't just take my word for it,<br><em>hear it from them 👇</em></p>
+    <p class="testi-sub reveal">Real results from real people who started just like you.</p>
+  </div>
+  <div class="container-wide">
+    <div class="testi-grid">
+      <div class="testi-card reveal">
+        <div class="testi-msg-bubble">Made my first sale the same day I posted a reel about it. And ever since, I've made at least one sale every single day. This method is honestly one of the best ways to get started making money online while actually earning at the same time 🙌</div>
+        <div class="testi-footer">
+          <div class="testi-avatar">A</div>
+          <div><span class="testi-name">Amara T.</span><span class="testi-handle">@amaracreates</span></div>
+          <span class="testi-heart">❤️</span>
+        </div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="testi-msg-bubble">I was so scared to start because I thought I needed to show my face. This guide completely changed that. I'm making consistent income now and nobody even knows who I am 😭✨</div>
+        <div class="testi-footer">
+          <div class="testi-avatar">S</div>
+          <div><span class="testi-name">Sophia R.</span><span class="testi-handle">@sophiadigital</span></div>
+          <span class="testi-heart">❤️</span>
+        </div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="testi-msg-bubble">The AI content system alone is worth 10x the price. I'm batching a full month of content in one afternoon now. I've already recommended this to five friends 🔥</div>
+        <div class="testi-footer">
+          <div class="testi-avatar">C</div>
+          <div><span class="testi-name">Chloe M.</span><span class="testi-handle">@chloemoneymoves</span></div>
+          <span class="testi-heart">❤️</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="pricing" id="pricing">
+  <div class="container">
+    <p class="section-label reveal" style="justify-content:center;">Get instant access today</p>
+    <h2 class="reveal">Everything. One price.<br><em>Zero recurring fees.</em></h2>
+    <p class="reveal">You're getting the full formula plus every bonus — for less than a takeout meal.</p>
+  </div>
+
+  <div class="price-card reveal">
+    <span class="badge-green">🔥 Limited Time Offer</span>
+    <div class="price-title">Faceless Income Formula</div>
+    <div class="price-desc">Complete digital bundle · Instant download · Lifetime access</div>
+
+    <div class="total-value">Total Bundle Value: $569+</div>
+    <div class="price-main-line">Similar bundles sell for <strong>$197+</strong></div>
+
+    <div class="price-amount">
+      <span class="currency">$</span>
+      <span class="amount">27</span>
+    </div>
+    <p class="price-hype">& you're getting ALL of this for just $27</p>
+    <p class="price-note">One-time payment — no subscriptions, ever.</p>
+
+    <div class="price-includes">
+      <div class="pi-row">
+        <div class="pi-check"><svg viewBox="0 0 10 8"><polyline points="1,4 3.5,6.5 9,1"/></svg></div>
+        <span>Faceless Income Formula — Complete Guide</span>
+      </div>
+      <div class="pi-row">
+        <div class="pi-check"><svg viewBox="0 0 10 8"><polyline points="1,4 3.5,6.5 9,1"/></svg></div>
+        <span>🎁 5,000+ Done-For-You Faceless Content Videos — Instagram, TikTok, YouTube ($147 value)</span>
+      </div>
+      <div class="pi-row">
+        <div class="pi-check"><svg viewBox="0 0 10 8"><polyline points="1,4 3.5,6.5 9,1"/></svg></div>
+        <span>🎁 625 Ready-To-Post Quotes ($67 value)</span>
+      </div>
+      <div class="pi-row">
+        <div class="pi-check"><svg viewBox="0 0 10 8"><polyline points="1,4 3.5,6.5 9,1"/></svg></div>
+        <span>🎁 Build & Launch Your Own Faceless Store ($47 value)</span>
+      </div>
+      <div class="pi-row">
+        <div class="pi-check"><svg viewBox="0 0 10 8"><polyline points="1,4 3.5,6.5 9,1"/></svg></div>
+        <span>🎁 Done-For-You Ebook Cover Templates ($27 value)</span>
+      </div>
+      <div class="pi-row">
+        <div class="pi-check"><svg viewBox="0 0 10 8"><polyline points="1,4 3.5,6.5 9,1"/></svg></div>
+        <span>🎁 Master Resale Rights – Keep 100% Profit ($97 value)</span>
+      </div>
+      <div class="pi-row">
+        <div class="pi-check"><svg viewBox="0 0 10 8"><polyline points="1,4 3.5,6.5 9,1"/></svg></div>
+        <span>Lifetime updates — free, always</span>
+      </div>
+    </div>
+
+    <a href="https://selar.com/114f874u71" target="_blank" rel="noopener" class="btn-green" style="display:block;text-align:center;border-radius:8px;padding:1.1rem 2rem;">
+      GET INSTANT ACCESS
+      <span class="btn-sub">AND START TODAY</span>
+    </a>
+    <div class="guarantee">
+      <span>🔒</span>&nbsp;30-day money-back guarantee. No questions asked.
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq">
+  <div class="container">
+    <p class="section-label reveal">Got questions?</p>
+    <h2 class="reveal">We've got <em>answers</em></h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q">Do I need any experience to start? <span class="arrow">▾</span></button>
+        <div class="faq-a"><p>Not at all. The Faceless Income Formula is designed for complete beginners. We start from the very foundation — no experience or tech skills required.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Will I really never need to show my face? <span class="arrow">▾</span></button>
+        <div class="faq-a"><p>Yes, 100%. Every strategy is specifically designed for faceless marketing — using AI voiceovers, text-based content, graphics, and automation. Your face stays private, always.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">How long until I see results? <span class="arrow">▾</span></button>
+        <div class="faq-a"><p>Results vary, but our 30-day action plan is built to get you to your first sale within a month. Many students see their first sale within 1–2 weeks of consistent action.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">What format is everything delivered in? <span class="arrow">▾</span></button>
+        <div class="faq-a"><p>Everything is delivered as instant digital downloads (PDFs + Canva links). Access everything on any device — phone, tablet, or laptop — immediately after purchase.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">What if it doesn't work for me? <span class="arrow">▾</span></button>
+        <div class="faq-a"><p>You're covered by a full 30-day money-back guarantee. If you're not satisfied for any reason within 30 days, simply reach out for a complete refund — no questions, no hassle.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section style="background:#1C1A18;text-align:center;padding:5rem 1.5rem;">
+  <p style="font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(2rem,5vw,3.2rem);font-weight:300;color:#FDFCFB;line-height:1.2;margin-bottom:1.2rem;" class="reveal">
+    Your quiet empire<br><em style="font-style:italic;color:#7A9E7E;">starts today.</em>
+  </p>
+  <p style="color:rgba(255,255,255,0.42);font-size:0.9rem;max-width:400px;margin:0 auto 2.4rem;" class="reveal">
+    Everything you need, none of the visibility you don't want. Just $27.
+  </p>
+  <a href="https://selar.com/114f874u71" target="_blank" rel="noopener" class="btn-green reveal">Get Instant Access — $27 →</a>
+  <p style="margin-top:1rem;font-size:0.74rem;color:#9E9489;" class="reveal">30-day guarantee · Instant download · Lifetime access</p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">Faceless Income Formula</div>
+  <p>© 2025 Faceless Income Formula. All rights reserved.&nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="#">Privacy Policy</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="#">Terms</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="#">Contact</a>
+  </p>
+</footer>
+
+<script>
+  // Scroll reveal
+  const reveals = document.querySelectorAll('.reveal');
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); }
+    });
+  }, { threshold: 0.08 });
+  reveals.forEach(el => obs.observe(el));
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-q').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.closest('.faq-item');
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+      if (!isOpen) item.classList.add('open');
+    });
+  });
+</script>
+</body>
+</html>
